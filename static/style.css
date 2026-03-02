@@ -1,0 +1,119 @@
+/* ============================= */
+/* Global Body Styling */
+/* ============================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+    min-height: 100vh;
+}
+
+/* ============================= */
+/* Main Card Styling */
+/* ============================= */
+.card {
+    border-radius: 20px;
+    border: none;
+    background: #ffffff;
+    transition: 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.01);
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================= */
+/* Heading */
+/* ============================= */
+h2 {
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+/* ============================= */
+/* Select Dropdown */
+/* ============================= */
+.select2-container--default .select2-selection--single {
+    height: 45px;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 28px;
+    font-size: 16px;
+}
+
+/* ============================= */
+/* Button Styling */
+/* ============================= */
+button {
+    border-radius: 30px !important;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #198754 !important;
+    color: #fff !important;
+}
+
+/* ============================= */
+/* Result Card */
+/* ============================= */
+#result .card {
+    border-radius: 15px;
+    background: #f8f9fa;
+}
+
+/* ============================= */
+/* List Items */
+/* ============================= */
+.list-group-item {
+    font-size: 18px;
+    border: none;
+    margin-bottom: 8px;
+    border-radius: 10px !important;
+    background: #ffffff;
+    transition: 0.3s ease;
+}
+
+.list-group-item:hover {
+    background-color: #e9f7ef;
+    transform: translateX(5px);
+}
+
+/* ============================= */
+/* Badge Styling */
+/* ============================= */
+.badge {
+    font-size: 14px;
+    padding: 6px 10px;
+}
+
+/* ============================= */
+/* Alert Styling */
+/* ============================= */
+.alert {
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+/* ============================= */
+/* Responsive Design */
+/* ============================= */
+@media (max-width: 768px) {
+
+    .card {
+        padding: 20px;
+    }
+
+    .list-group-item {
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
